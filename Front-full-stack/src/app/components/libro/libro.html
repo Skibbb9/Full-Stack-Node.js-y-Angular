@@ -1,0 +1,12 @@
+@if(isLoadingLibro()){
+    cargando..
+
+} 
+@else if (libro()) {
+  <div>
+    {{ libro()?.autor }}
+    {{ libro()?.publicacion }}
+  </div>
+} @else {
+  <p>Cargando…</p>
+}
